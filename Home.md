@@ -1,0 +1,2 @@
+# Beacon Wars Dokumentation
+## Einleitung
