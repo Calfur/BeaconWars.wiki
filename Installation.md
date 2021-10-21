@@ -40,6 +40,6 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
     children:
       deathban.command.revive: false
   ```
-  Datei speichern und Server neu laden mit dem Command`/reload`.
+  Datei speichern und Server neu laden mit dem Command `/reload`.
   
-- [ ]   
+- [ ] ...
