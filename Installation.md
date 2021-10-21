@@ -21,4 +21,5 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
 ```
 - [ ] Den Server erneut starten `java -jar spigot-X.XX.X.jar nogui`
 
-![diamond](diamond.png)
+
+
