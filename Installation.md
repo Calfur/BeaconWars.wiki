@@ -43,9 +43,7 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   ```
   Datei speichern und Server neu laden mit dem Command `/reload`.
   
-<<<<<<< Updated upstream
-- [ ] ...
-=======
+
 - [ ] Die 3 Teams hinzufügen mit [/team](./CommandÜbersicht\#/team)
   Beispiel für die Konsole:
 
@@ -54,7 +52,6 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   team add 2 RED 200 70 -600 Patrick
   team add 3 DARK_GREEN -450 75 200 Letsjohannes
   ```
-
 - [ ] Spieler hinzufügen mit [/player](./CommandÜbersicht\#/player)
   Admins und Spectators sollen ebenfalls hinzugefügt werden, ins Team mit der Id -1
   Beispiel für die Konsole:
@@ -83,5 +80,4 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
 - [ ] [Eigene Events](./EigeneEvents.md) durchführen
 
 - [ ] Falls nach einigen Stunden Spielen die **Serverperformance** nachlässt, empfiehlt es sich den Server neu zu starten.
-  Wichtig: wenn der Server während eines Beacon Events neu gestartet wird, wird der Beacon Event gelöscht
->>>>>>> Stashed changes
+  Wichtig: wenn der Server während eines Beacon Events neu gestartet wird, wird der Beacon Event gelöscht.
