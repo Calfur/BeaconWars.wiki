@@ -74,7 +74,7 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   - [ ] Sobald alle Spieler in die Lobby gejoint sind, erneut den Befehl [/projectstart](./CommandÜbersicht\#projectstart) ausführen, um den Countdown zu starten.
     Die Spieler werden nun in den Survival Modus gesetzt und zu ihrem Beacon teleportiert. 
   
-- [ ] [Beacon Events](./BeaconEvent) erstellen & Durchführen
+- [ ] [Beacon Events](./BeaconEvents) erstellen & Durchführen
 
 - [ ] [Eigene Events](./EigeneEvents) durchführen
 
