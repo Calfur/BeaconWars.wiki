@@ -1,9 +1,7 @@
 # Command Übersicht
 
 ### /beaconEvent
-
 Zum hinzufuegen oder löschen von Becon Events
-
 ```console
 /beaconevent add [StartDatumZeit] [Dauer] [RaubzugDauer]  
 ```
@@ -12,27 +10,19 @@ d (yyyy-MM-dd_HH:mm)
 /beaconevent delete
 ```
 d
-
 ### /buildmode
-
 Aktiviert oder Deaktiviert den Baumodus
-
 ```console
 /buildmode
 ```
 d
-
 ### /collect
-
 Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
-
 ```console
 /collect diamond [Anzahl]
 ```
 d
-
 ### /compass
-
 Erhalte einen Kompass welcher auf das ausgewählten Ziel zeigt
 
 ```console
@@ -47,18 +37,14 @@ d
 /compass Beacon [TeamNummer]
 ```
 d
-
 ### /nameNametag
-
 Benennt nametags welche in der Main-Hand gehalten werden
 
 ```console
 /namenametag [Name...
 ```
 d
-
 ### /player
-
 Interagiert mit der Spielerdatenbank
 
 ```console
@@ -82,9 +68,7 @@ d
 ```
 d
 ### /playerkill
-
 Interagiert mit der Killdatenbank
-
 ```console
 /playerkill list
 ```
@@ -106,27 +90,20 @@ d
 ```
 d
 ### /projectStart
-
 Aktiviert oder Deaktiviert den Projektstart Zustand
 
 ```console
 /projectStart
 ```
 d
-
 ### /reloadConfig
-
 Ladet die Konfigurationen neu basierend auf dem config.yml file
-
 ```console
 /reloadconfig
 ```
 d
-
 ### /startProjectForPlayers
-
 Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint)
-
 ```console
 /startprojectforplayers
 ```
@@ -135,11 +112,8 @@ d
 /startprojectforplayers [Spieler]
 ```
 d
-
 ### /team
-
 Interagiert mit der Teamdatenbank
-
 ```console
 /<command> list
 ```
@@ -161,57 +135,38 @@ d
 ```
 d
 ### /totemCooldown
-
 Gibt die verbleibende cooldown Zeit zurück
-
 ```console
 /totemCooldown
 ```
-
 d
-
 ```console
 /totemCooldown [PlayerName]
 ```
-
 d
-
 ### /transaction
-
 Interagiert mit der Transaktionsdatenbank
-
 ```console
 /transaction list
 ```
-
 d
-
 ```console
 /transaction list [Seite]
 ```
-
 d
-
 ```console
 /transaction info [Id]
 ```
-
 d
-
 ```console
 /transaction add diamonds [Anzahl] [SpielerName] [Grund...
 ```
-
 d negative
-
 ```console
 /transaction add points [Anzahl] [SpielerName] [Grund...
 ```
-
 d
-
 ```console
 /transaction reverse [Id]
 ```
-
 d
