@@ -7,7 +7,7 @@
     `gamemode=survival` -> `gamemode=adventure`
   - [ ] Eine Zeile mit dem gewünschten **Seed** hinzufügen:
     `level-seed=123`
-    Für mehr Informationen zu geeigneten Seeds siehe [Minecraft Welt](./MinecraftWelt.md).
+    Für mehr Informationen zu geeigneten Seeds siehe [Minecraft Welt](./MinecraftWelt).
   - [ ] **Spawnprotection** entfernen:
     `spawn-protection=16` -> `spawn-protection=0`
   - [ ] **Command Blöcke** einschalten:
@@ -74,9 +74,9 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   - [ ] Sobald alle Spieler in die Lobby gejoint sind, erneut den Befehl [/projectstart](./CommandÜbersicht\#projectstart) ausführen, um den Countdown zu starten.
     Die Spieler werden nun in den Survival Modus gesetzt und zu ihrem Beacon teleportiert. 
   
-- [ ] [Beacon Events](./BeaconEvent.md) erstellen & Durchführen
+- [ ] [Beacon Events](./BeaconEvent) erstellen & Durchführen
 
-- [ ] [Eigene Events](./EigeneEvents.md) durchführen
+- [ ] [Eigene Events](./EigeneEvents) durchführen
 
 - [ ] Falls nach einigen Stunden Spielen die **Serverperformance** nachlässt, empfiehlt es sich den Server neu zu starten.
   Wichtig: wenn der Server während eines Beacon Events neu gestartet wird, wird der Beacon Event gelöscht.
