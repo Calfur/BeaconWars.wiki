@@ -7,7 +7,7 @@
     `gamemode=survival` -> `gamemode=adventure`
   - [ ] Eine Zeile mit dem gewünschten **Seed** hinzufügen:
     `level-seed=123`
-    Für mehr Informationen zu geeigneten Seeds siehe [Minecraft Welt](./MinecraftWelt).
+    Für mehr Informationen zu geeigneten Seeds siehe [Minecraft Welt](./MinecraftWelt#Seed).
   - [ ] **Spawnprotection** entfernen:
     `spawn-protection=16` -> `spawn-protection=0`
   - [ ] **Command Blöcke** einschalten:
