@@ -63,7 +63,7 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   player add Daemler 3 Damian
   ```
   
-- [ ] Die [Vorgebauten Dinge](./MinecraftWelt#Vorgebaute Dinge) bauen (Spawn, Lobby...)
+- [ ] Die [Vorgebauten Dinge](./MinecraftWelt#Vorgebaute-Dinge) bauen (Spawn, Lobby...)
 
 - [ ] **Backup** vom kompletten Server erstellen und Teststart durchführen
 
