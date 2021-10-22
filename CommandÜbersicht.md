@@ -2,3 +2,15 @@
 
 ### /deathban
 
+
+
+### /transaction
+
+
+
+### /player
+
+
+
+### /team
+

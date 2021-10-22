@@ -3,8 +3,8 @@
 ### Seed
 
 Der Seed soll sorgfältig ausgewählt werden, ein geeigneter Seed ist wichtig.
-Um das finden eines Seeds zu erleichtern kann das tool [Chunkbase](https://www.chunkbase.com/apps/seed-map) verwendet werden. Mit dem Tool werden Seeds berechnet und eine Karte mit den Biomen und Strukturen angezeigt.
-Ein Screenshot dieser Karte kann auch mit den Spielern geteilt werden, um ihnen das planen von Strategien zu ermöglichen.
+Um das finden eines Seeds zu erleichtern kann das Tool [Chunkbase](https://www.chunkbase.com/apps/seed-map) verwendet werden. Mit dem Tool werden Seeds berechnet und eine Karte mit den Biomen und Strukturen angezeigt.
+Ein Screenshot dieser Karte kann auch mit den Teilnehmern geteilt werden, um ihnen das planen von Strategien zu ermöglichen.
 
 Ein gut geeigneter Seed erfüllt folgende Eigenschaften:
 
@@ -29,5 +29,5 @@ Falls man Netheriteblöcke entfernen muss, kann man den Command `/setblock` oder
 Die Beacons in den Dörfern werden automatisch platziert, wenn die Teams per Command erstellt werden. Nach Wunsch kann jeweils eine Glasscheibe in der Teamfarbe auf dem Beacon platziert werden. 
 
 Irgendwo in der Welt soll die **Lobby** gebaut werden. Sie kann beispielsweise in der Luft über dem Stündlichen Diamantdrop gebaut werden, und aus einer Barrierblock-Box bestehen. Es soll nicht möglich sein aus dem Spawn herauszukommen oder zu sterben (Die Spieler sind im Adventure Mode wenn sie in der Lobby sind). Die Spieler sollen beim erstmaligen betreten der Welt hier spawnen, der **Spawnpunkt** muss also hierhin versetzt werden. Bei Projektstart werden die Spieler automatisch zu ihren Beacons teleportiert. Spieler welche im Nachhinein joinen und darum nicht teleportiert wurden, oder Spieler welche keinen anderen Spawnpunkt mehr haben werden wieder in diesem Raum landen. Darum muss nach dem Projektstart ein **Commandblock** mit einem Button aufgestellt werden. Der Commandblock soll folgenden Command enthalten: `startprojectforplayers`.
-![](.\Images\Loby.png)
+![](.\Images\lobby.png)
 
