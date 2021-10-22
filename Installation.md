@@ -43,8 +43,7 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   ```
   Datei speichern und Server neu laden mit dem Command `/reload`.
   
-
-- [ ] Die 3 Teams hinzufügen mit [/team](./CommandÜbersicht\#/team)
+- [ ] Die 3 Teams hinzufügen mit [/team](./CommandÜbersicht\#team)
   Beispiel für die Konsole:
 
   ```console
@@ -52,7 +51,7 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
   team add 2 RED 200 70 -600 Patrick
   team add 3 DARK_GREEN -450 75 200 Letsjohannes
   ```
-- [ ] Spieler hinzufügen mit [/player](./CommandÜbersicht\#/player)
+- [ ] Spieler hinzufügen mit [/player](./CommandÜbersicht\#player)
   Admins und Spectators sollen ebenfalls hinzugefügt werden, ins Team mit der Id -1
   Beispiel für die Konsole:
   
@@ -70,9 +69,9 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
 
 - [ ] Projektstart
 
-  - [ ] Den Befehl [/projectstart](./CommandÜbersicht\#/projectstart) ausführen, um das Projekt in den **Startmodus** zu versetzen.
+  - [ ] Den Befehl [/projectstart](./CommandÜbersicht\#projectstart) ausführen, um das Projekt in den **Startmodus** zu versetzen.
     Im Startmodus ist PvP deaktiviert und der Server läuft auf peaceful.
-  - [ ] Sobald alle Spieler in die Lobby gejoint sind, erneut den Befehl [/projectstart](./CommandÜbersicht\#/projectstart) ausführen, um den Countdown zu starten.
+  - [ ] Sobald alle Spieler in die Lobby gejoint sind, erneut den Befehl [/projectstart](./CommandÜbersicht\#projectstart) ausführen, um den Countdown zu starten.
     Die Spieler werden nun in den Survival Modus gesetzt und zu ihrem Beacon teleportiert. 
   
 - [ ] [Beacon Events](./BeaconEvent.md) erstellen & Durchführen
