@@ -2,51 +2,216 @@
 
 ### /beaconEvent
 
+Zum hinzufuegen oder löschen von Becon Events
 
+```console
+/beaconevent add [StartDatumZeit] [Dauer] [RaubzugDauer]  
+```
+d (yyyy-MM-dd_HH:mm)
+```console
+/beaconevent delete
+```
+d
 
 ### /buildmode
 
+Aktiviert oder Deaktiviert den Baumodus
 
+```console
+/buildmode
+```
+d
 
 ### /collect
 
+Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 
+```console
+/collect diamond [Anzahl]
+```
+d
 
 ### /compass
 
+Erhalte einen Kompass welcher auf das ausgewählten Ziel zeigt
 
+```console
+/compass Spawn
+```
+d
+```console
+/compass Base [TeamNummer]
+```
+d
+```console
+/compass Beacon [TeamNummer]
+```
+d
 
 ### /nameNametag
 
+Benennt nametags welche in der Main-Hand gehalten werden
 
+```console
+/namenametag [Name...
+```
+d
 
 ### /player
 
+Interagiert mit der Spielerdatenbank
 
-
+```console
+/player list
+```
+d
+```console
+/player info [SpielerName]
+```
+d
+```console
+/player add [SpielerName] [TeamNummer] [RealName]
+```
+d
+```console
+/player edit [SpielerName] [TeamNummer] [RealName]
+```
+d
+```console
+/player delete [SpielerName]
+```
+d
 ### /playerkill
 
+Interagiert mit der Killdatenbank
 
-
+```console
+/playerkill list
+```
+d
+```console
+/playerkill list [Seite]
+```
+d
+```console
+/playerkill info [Id]
+```
+d
+```console
+/playerkill add [KillerName] [OpferName] [Grund...
+```
+d
+```console
+/playerkill delete [Id]
+```
+d
 ### /projectStart
 
+Aktiviert oder Deaktiviert den Projektstart Zustand
 
+```console
+/projectStart
+```
+d
 
 ### /reloadConfig
 
+Ladet die Konfigurationen neu basierend auf dem config.yml file
 
+```console
+/reloadconfig
+```
+d
 
 ### /startProjectForPlayers
 
+Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint)
 
+```console
+/startprojectforplayers
+```
+d
+```console
+/startprojectforplayers [Spieler]
+```
+d
 
 ### /team
 
+Interagiert mit der Teamdatenbank
 
-
+```console
+/<command> list
+```
+d
+```console
+/<command> info [TeamNummer]
+```
+d
+```console
+/<command> add [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
+```
+d
+```console
+/<command> edit [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
+```
+d
+```console
+/<command> delete [TeamNumme]
+```
+d
 ### /totemCooldown
 
+Gibt die verbleibende cooldown Zeit zurück
 
+```console
+/totemCooldown
+```
+
+d
+
+```console
+/totemCooldown [PlayerName]
+```
+
+d
 
 ### /transaction
 
+Interagiert mit der Transaktionsdatenbank
+
+```console
+/transaction list
+```
+
+d
+
+```console
+/transaction list [Seite]
+```
+
+d
+
+```console
+/transaction info [Id]
+```
+
+d
+
+```console
+/transaction add diamonds [Anzahl] [SpielerName] [Grund...
+```
+
+d negative
+
+```console
+/transaction add points [Anzahl] [SpielerName] [Grund...
+```
+
+d
+
+```console
+/transaction reverse [Id]
+```
+
+d
