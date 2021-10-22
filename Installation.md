@@ -78,5 +78,5 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
 
 - [ ] [Eigene Events](./EigeneEvents) durchführen
 
-- [ ] Falls nach einigen Stunden Spielen die **Serverperformance** nachlässt, empfiehlt es sich den Server neu zu starten.
+- [ ] Falls nach einigen Stunden Spielen die **Serverperformance** nachlässt, empfiehlt es sich den Server neu zu starten.  
   Wichtig: wenn der Server während eines Beacon Events neu gestartet wird, wird der Beacon Event gelöscht.
