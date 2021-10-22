@@ -22,12 +22,12 @@ Ein gut geeigneter Seed erfüllt folgende Eigenschaften:
 
 ### Vorgebaute Dinge
 
-Am **Spawn** kann ein kleines Gebäude/Plateau gebaut werden auf welchem der Stündliche Diamant dropt. Die Höhe und Position auf welcher der Diamant dropt, kann mit  einer [Konfiguration](./Konfigurationen.md) eingestellt werden.
+Am **Spawn** kann ein kleines Gebäude/Plateau gebaut werden auf welchem der Stündliche Diamant dropt. Die Höhe und Position auf welcher der Diamant dropt, kann mit  einer [Konfiguration](./Konfigurationen) eingestellt werden.
 Es wird empfohlen, unter dem Diamantspawn eine 3x3 Plattform aus Netheriteblöcken zu bauen, diese sind unzerstörbar.
 Falls man Netheriteblöcke entfernen muss, kann man den Command `/setblock` oder `/fill` benutzen.
 
 Die Beacons in den Dörfern werden automatisch platziert, wenn die Teams per Command erstellt werden. Nach Wunsch kann jeweils eine Glasscheibe in der Teamfarbe auf dem Beacon platziert werden. 
 
-Irgendwo in der Welt soll die **Lobby** gebaut werden. Sie kann beispielsweise in der Luft über dem Stündlichen Diamantdrop gebaut werden, und aus einer Barrierblock-Box bestehen. Es soll nicht möglich sein aus dem Spawn herauszukommen oder zu sterben (Die Spieler sind im Adventure Mode wenn sie in der Lobby sind). Die Spieler sollen beim erstmaligen betreten der Welt hier spawnen, der **Spawnpunkt** muss also hierhin versetzt werden. Bei Projektstart werden die Spieler automatisch zu ihren Beacons teleportiert. Spieler welche im Nachhinein joinen und darum nicht teleportiert wurden, oder Spieler welche keinen anderen Spawnpunkt mehr haben werden wieder in diesem Raum landen. Darum muss nach dem Projektstart ein **Commandblock** mit einem Button aufgestellt werden. Der Commandblock soll folgenden Command enthalten: `startprojectforplayers`.
+Irgendwo in der Welt soll die **Lobby** gebaut werden. Sie kann beispielsweise in der Luft über dem Stündlichen Diamantdrop gebaut werden, und aus einer Barrierblock-Box bestehen. Es soll nicht möglich sein aus dem Spawn herauszukommen oder zu sterben (Die Spieler sind im Adventure Mode wenn sie in der Lobby sind). Die Spieler sollen beim erstmaligen betreten der Welt hier spawnen, der **Spawnpunkt** muss also hierhin versetzt werden. Bei Projektstart werden die Spieler automatisch zu ihren Beacons teleportiert. Spieler welche im Nachhinein joinen und darum nicht teleportiert wurden, oder Spieler welche keinen anderen Spawnpunkt mehr haben werden wieder in diesem Raum landen. Darum muss nach dem Projektstart ein **Commandblock** mit einem Button aufgestellt werden. Der Commandblock soll folgenden den Command [/startProjectForPlayers](./CommandÜbersicht#startProjectForPlayers)
 ![](.\Images\lobby.png)
 

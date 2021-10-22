@@ -1,10 +1,22 @@
 # Command Übersicht
 
-### /deathban
+### /beaconEvent
 
 
 
-### /transaction
+### /buildmode
+
+
+
+### /collect
+
+
+
+### /compass
+
+
+
+### /nameNametag
 
 
 
@@ -12,9 +24,29 @@
 
 
 
+### /playerkill
+
+
+
+### /projectStart
+
+
+
+### /reloadConfig
+
+
+
+### /startProjectForPlayers
+
+
+
 ### /team
 
 
 
-### /projectstart
+### /totemCooldown
+
+
+
+### /transaction
 
