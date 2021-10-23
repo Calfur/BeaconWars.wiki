@@ -113,24 +113,36 @@ Interagiert mit der Killdatenbank
 ```console
 /playerkill list
 ```
-d
+Listet die neusten Kills auf, mit Id, Killer und Opfer
 ```console
 /playerkill list [Seite]
 ```
-d
+**[Seite]** Seitenzahl um ältere Kills anzuzeigen.   
+Listet 10 Kills auf, welche sich auf der angegebenen Seite befinden.
+
 ```console
 /playerkill info [Id]
 ```
-d
+**[Id]** Nummer des Kills.  
+Gibt folgende Informationen:
+
+- Killer
+- Opfer
+- Datum & Zeit
+
 ```console
 /playerkill add [KillerName] [OpferName] [Grund...
 ```
-d
+**[KillerName]**  Der Spieler Name vom Killer  
+**[OpferName]**  Der Spieler Name vom Opfer  
+**[Grund...**  Der Grund, warum der Kill manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+Fügt Kills manuell hinzu. Wird benutzt, wenn Kills vom Plugin nicht registriert wurden, zB. aufgrund einer Falle oder TnT
+
 ```console
 /playerkill delete [Id]
 ```
 Löscht den Kill, dies kann nicht rückgängig gemacht werden.  
-Das löschen des Kills hat keinen Einfluss auf die ausgezahlte Belohnung. Um diese Rückgängig zu machen muss der Command [/transaction reverse](#transaction) benutzt werden.
+Das löschen des Kills hat keinen Einfluss auf die ausgezahlte Belohnung. Um diese Rückgängig zu machen, muss der Command [/transaction reverse](#transaction) benutzt werden.
 
 ## /projectStart
 Aktiviert oder Deaktiviert den Projektstart Zustand
