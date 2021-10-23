@@ -1,8 +1,6 @@
-# Empfohlene Regeln
-
 Durch das umfangreiche Plugin fallen viele Regeln weg. Alle verbotenen Craftingrezepte sind zum Beispiel einfach deaktiviert, man muss diese also nicht extra im Regelwerk verbieten. Grundsätzlich ist es für die Teilnehmer möglich, am Projekt teilzunehmen, wenn sie nur dieses Regelwerk lesen und dann auf den Server joinen. Natürlich empfiehlt es sich trotzdem, sich auch die  Plugin Übersicht anzusehen um zu verstehen um was es konkret geht.
 
-Falls jemand die Regeln nicht einhält, könnte eine mögliche **Strafe** sein, ihm Punkte oder Diamanten abzuziehen. Dazu kann der Command [/transaction](./CommandÜbersicht\#transaction) benutzt werden. Es ist mit diesem Befehlt auch möglich, den Kontostand der nicht eingesammelten Diamanten des Spielers auf unter 0 zu setzen, er kann dann erst wieder Diamanten einsammeln sobald sein Kontostand wieder positiv ist.
+Falls jemand die Regeln nicht einhält, könnte eine mögliche **Strafe** sein, ihm Punkte oder Diamanten abzuziehen. Dazu kann der Command [/transaction](./Command-Übersicht\#transaction) benutzt werden. Es ist mit diesem Befehlt auch möglich, den Kontostand der nicht eingesammelten Diamanten des Spielers auf unter 0 zu setzen, er kann dann erst wieder Diamanten einsammeln sobald sein Kontostand wieder positiv ist.
 
 
 
