@@ -34,36 +34,44 @@ Mit diesem Command wird der Baumodus aktiviert. Dazu müssen folgende Bedingunge
 
 Die Bedingungen können durch [Konfigurationen](Konfigurationen) angepasst werden.  
 
-Wenn der Baumodus bereits aktiv ist, wird er mit dem selben Command wieder deaktiviert. Nun gibt es einen Cooldown, bis der Spieler wieder in den Baumodus wechseln kann.
+Wenn der Baumodus bereits aktiv ist, wird er mit dem selben Command wieder deaktiviert. Nun startet ein Cooldown, bis der Spieler wieder in den Baumodus wechseln kann.
 
 ## /collect
 Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 ```console
 /collect diamond [Anzahl]
 ```
-d
+**[Anzahl]** Wie viele Diamanten der Spieler einsammeln möchte  
+Durch das töten von gegnerischen Spielern bekommt man Diamanten gutgeschrieben. Den aktuellen Kontostand kann man sich ansehen, in dem man Tab drückt.  Der Command kann nur ausgeführt werden, wenn ein Inventarslot frei ist.
+
 ## /compass
 Erhalte einen Kompass welcher auf das ausgewählten Ziel zeigt
 
 ```console
 /compass Spawn
 ```
-d
+Gibt dem Spieler einen Kompass, welcher zum stündlichen Diamantdrop zeigt. 
 ```console
 /compass Base [TeamNummer]
 ```
-d
+**[TeamNummer]** Die Id des Teams, zu welchem der Spieler einen Kompass erhalten möchte.  
+Gibt dem Spieler einen Kompass, welcher zum Ort wo der Beacon steht zeigt, falls er nicht abgebaut wurde. 
+
 ```console
 /compass Beacon [TeamNummer]
 ```
-d
+**[TeamNummer]** Die Id des Teams, zu welchem der Spieler einen Kompass erhalten möchte.  
+Gibt dem Spieler einen Kompass, welcher zum Beacon zeigt. Wenn der Beacon abgebaut wurde, zeigt der Kompass zur Person mit dem Beacon im Inventar. Dieser Kompass kann mit Rechtsklick aktualisiert werden. 
+
 ## /nameNametag
 Benennt nametags welche in der Main-Hand gehalten werden
 
 ```console
 /namenametag [Name...
 ```
-d
+**[Name...** Der Name welchen das Nametag erhalten soll. Mehrere Wörter sind möglich  
+Weil Ambosse deaktiviert sind, gibt es keine andere Möglichkeit Nametags umzubenennen. 
+
 ## /player
 Interagiert mit der Spielerdatenbank
 
