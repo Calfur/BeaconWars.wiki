@@ -180,7 +180,7 @@ Ladet die Konfigurationen neu basierend auf dem config.yml file
 ```console
 /reloadconfig
 ```
-Die BeaconWars [Konfigurationen](Konfigurationen) werden neu geladen. Mit diesem Befehl kann das Neustarten oder Reloaden des Kompletten Servers umgangen werden, ein aktiver Beacon Event wird nicht gelöscht.
+Die BeaconWars [Konfigurationen](./Konfigurationen) werden neu geladen. Mit diesem Befehl kann das Neustarten oder Reloaden des Kompletten Servers umgangen werden, ein aktiver Beacon Event wird nicht gelöscht.
 ## /startProjectForPlayers
 Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint). Der Command wird benötigt für Spieler welche den Projektstart verpasst haben oder keinen Spawnpoint mehr haben. 
 ```console
@@ -216,14 +216,17 @@ Gibt folgende Informationen:
 **[Farbe]** Die Teamfarbe, ein Wert aus dieser Liste: `AQUA, BLUE, DARK_AQUA, DARK_BLUE, DARK_GREEN, DARK_PURPLE, DARK_RED, GREEN, LIGHT_PURPLE, RED, WHITE, YELLOW `.  
 **[Beacon_x]** Die X-Koordinate vom Beacon.  
 **[Beacon_y]** Die Y-Koordinate vom Beacon.  
-**[Beacon_z] **Die Z-Koordinate vom Beacon.  
+**[Beacon_z]** Die Z-Koordinate vom Beacon.  
 **[TeamLeader]** Der Team Leader welcher zuständig ist für das Team. Auf diesen Namen werden Teampunkte abgezogen wenn der Beacon geklaut wurde. Ansonsten hat der Team Leader keine funktion im Plugin.  
-Fügt ein neues Team hinzu. 
+
+Fügt ein neues Team hinzu. Bei den Beacon Koordinaten wird automatisch ein Beacon mit 9 Netheriteblöcken platziert. Die Welt in welcher der Beacon platziert wird kann mit einer [Konfiguration](./Konfigurationen) geändert werden. 
 
 ```console
 /team edit [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
 ```
-Editiert das bestehende Team mit der **[TeamNummer]**. Die **[TeamNummer]** kann mit dem Command nicht editiert werden. 
+Editiert das bestehende Team mit der **[TeamNummer]**. Die **[TeamNummer]** kann mit dem Command nicht editiert werden.   
+Wenn sich die Beacon Koordinaten geändert haben, wird der Beacon durch Luft ersetzt und am neuen Ort platziert. 
+
 ```console
 /team delete [TeamNumme]
 ```
@@ -234,34 +237,57 @@ Gibt die verbleibende cooldown Zeit zurück
 ```console
 /totemCooldown
 ```
-d
+Zeigt die verbleibende Zeit vom eigenen Totem-Cooldown an.
 ```console
 /totemCooldown [PlayerName]
 ```
-d
+**[PlayerName]** Der Name von einem Spieler.
+Zeigt die verbleibende Zeit vom Totem-Cooldown an.
+
 ## /transaction
 Interagiert mit der Transaktionsdatenbank
 ```console
 /transaction list
 ```
-d
+Listet die neusten Transaktionen auf, mit Id, Zeit, Spieler, Diamanten und Punkten
 ```console
 /transaction list [Seite]
 ```
-d
+**[Seite]** Seitenzahl um ältere Transaktionen anzuzeigen.   
+Listet 10 Transaktionen auf, welche sich auf der angegebenen Seite befinden.
+
 ```console
-/transaction info [Id]
+/playerkill info [Id]
 ```
-d
+
+**[Id]** Nummer der Transaktion.  
+Gibt folgende Informationen:
+
+- Datum & Zeit
+- Spieler
+- Team
+- Anzahl ausgezahlte/abgezogene Diamanten
+- Anzahl ausgezahlte/abgezogene Punkte
+- Grund
+
 ```console
 /transaction add diamonds [Anzahl] [SpielerName] [Grund...
 ```
-d negative
+**[Anzahl]** Die Anzahl Diamanten welche transferiert werden. Kann auch negativ sein.  
+**[SpielerName]** Der Name des Empfängers  
+**[Grund...** Der Grund, warum die Transaktion manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+Führt eine neue Transaktion aus. Die Diamanten werden zum Guthaben vom ausgewählten Spieler dazu oder abgerechnet. Das Guthaben des Spielers kann so auch ins negative fallen.
+
 ```console
 /transaction add points [Anzahl] [SpielerName] [Grund...
 ```
-d
+**[Anzahl]** Die Anzahl Diamanten welche transferiert werden. Kann auch negativ sein.  
+**[SpielerName]** Der Name des Empfängers  
+**[Grund...** Der Grund, warum die Transaktion manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+Führt eine neue Transaktion aus. Die Punkte werden dem Team vom ausgewählten Spieler dazu oder abgerechnet.
+
 ```console
-/transaction reverse [Id]
+/transaction reverse [Id] [Grund...
 ```
-d
+
+Macht eine Transaktion rückgängig. Statt sie zu löschen wird automatisch eine neue Transaktion mit den umgedrehten Anzahlen ausgeführt. So kann man im Nachhinein noch nachvollziehen was warum rückgängig gemacht wurde. Darum ist es Theoretisch möglich, die selbe Transaktion mehrmals rückgängig zu machen.
