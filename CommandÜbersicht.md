@@ -1,15 +1,27 @@
 # Command Übersicht
 
 ### /beaconEvent
-Zum hinzufuegen oder löschen von Becon Events
+Zum hinzufügen oder löschen von Beacon Events
+
 ```console
-/beaconevent add [StartDatumZeit] [Dauer] [RaubzugDauer]  
+/beaconevent add [StartDatumZeit]
 ```
-d (yyyy-MM-dd_HH:mm)
+
+Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes startet wird im Scoreboard angezeigt.  
+**[StartDatumZeit]** Die Start Zeit des Beacon Events im Format `yyyy-MM-dd_HH:mm`  
+
+```console
+/beaconevent add [StartDatumZeit] [EventDauer] [RaubzugDauer]
+```
+**[EventDauer]** Die Dauer des Beacon Events in Minuten. Standard ist 90.  
+**[RaubzugDauer]** Die Zeit welche man hat, um den Beacon nach dem abbauen zurück in die eigene Base zu bringen. Standard ist 12.  
+
 ```console
 /beaconevent delete
 ```
-d
+Löscht den Beacon Event, welcher als nächstes startet.  
+
+
 ### /buildmode
 Aktiviert oder Deaktiviert den Baumodus
 ```console
