@@ -14,7 +14,8 @@ Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes sta
 /beaconevent add [StartDatumZeit] [EventDauer] [RaubzugDauer]
 ```
 **[EventDauer]** Die Dauer des Beacon Events in Minuten. Standard ist 90.  
-**[RaubzugDauer]** Die Zeit welche man hat, um den Beacon nach dem abbauen zurück in die eigene Base zu bringen. Standard ist 12.  
+**[RaubzugDauer]** Die Zeit in Minuten welche man hat, um den Beacon nach dem abbauen zurück in die eigene Base zu bringen. Standard ist 12.  
+
 
 ```console
 /beaconevent delete
