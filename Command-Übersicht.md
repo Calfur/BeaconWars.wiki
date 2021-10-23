@@ -6,6 +6,7 @@ Zum hinzufügen oder löschen von Beacon Events
 ```
 
 **[StartDatumZeit]** Die Start Zeit des Beacon Events im Format `yyyy-MM-dd_HH:mm`.  
+
 Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes startet wird im Scoreboard angezeigt.
 
 ```console
@@ -13,6 +14,8 @@ Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes sta
 ```
 **[EventDauer]** Die Dauer des Beacon Events in Minuten. Standard ist 90.  
 **[RaubzugDauer]** Die Zeit in Minuten welche man hat, um den Beacon nach dem abbauen zurück in die eigene Base zu bringen. Standard ist 12.  
+
+Fügt einen neuen Beacon Event mit angepassten Zeiten hinzu.
 
 ```console
 /beaconevent delete
@@ -42,6 +45,7 @@ Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 /collect diamond [Anzahl]
 ```
 **[Anzahl]** Wie viele Diamanten der Spieler einsammeln möchte.  
+
 Durch das töten von gegnerischen Spielern bekommt man Diamanten gutgeschrieben. Den aktuellen Kontostand kann man sich ansehen, in dem man Tab drückt.  Der Command kann nur ausgeführt werden, wenn ein Inventarslot frei ist.
 
 ## /compass
@@ -54,13 +58,15 @@ Gibt dem Spieler einen Kompass, welcher zum stündlichen Diamantdrop zeigt.
 ```console
 /compass Base [TeamNummer]
 ```
-**[TeamNummer]** Die Id des Teams, zu welchem der Spieler einen Kompass erhalten möchte.  
+**[TeamNummer]** Die Id des Teams, zu welcher Base der Spieler einen Kompass erhalten möchte.  
+
 Gibt dem Spieler einen Kompass, welcher zum Ort wo der Beacon steht zeigt, falls er nicht abgebaut wurde. 
 
 ```console
 /compass Beacon [TeamNummer]
 ```
-**[TeamNummer]** Die Id des Teams, zu welchem der Spieler einen Kompass erhalten möchte.  
+**[TeamNummer]** Die Id des Teams, zu welchem Beacon der Spieler einen Kompass erhalten möchte.  
+
 Gibt dem Spieler einen Kompass, welcher zum Beacon zeigt. Wenn der Beacon abgebaut wurde, zeigt der Kompass zur Person mit dem Beacon im Inventar. Dieser Kompass kann mit Rechtsklick aktualisiert werden. 
 
 ## /nameNametag
@@ -83,6 +89,7 @@ Listet alle Spieler auf, mit Kills, Toden und Kopfgeld.
 /player info [SpielerName]
 ```
 **[SpielerName]** Minecraft Name des Spielers.  
+
 Gibt folgende Informationen:
 
 - Team Nummer
@@ -98,6 +105,7 @@ Gibt folgende Informationen:
 ```
 **[TeamNummer]**  Die Nummer des Teams vom Spieler  
 **[RealName]**  Der Name des Spielers, mit welchem der Spieler ausserhalb von Minecraft identifiziert wird  
+
 Fügt einen Spieler hinzu. Das Team des Spielers muss zuerst hinzugefügt werden. 
 
 ```console
@@ -118,12 +126,14 @@ Listet die neusten Kills auf, mit Id, Killer und Opfer
 /playerkill list [Seite]
 ```
 **[Seite]** Seitenzahl um ältere Kills anzuzeigen.   
+
 Listet 10 Kills auf, welche sich auf der angegebenen Seite befinden.
 
 ```console
 /playerkill info [Id]
 ```
 **[Id]** Nummer des Kills.  
+
 Gibt folgende Informationen:
 
 - Killer Name
@@ -136,6 +146,7 @@ Gibt folgende Informationen:
 **[KillerName]**  Der Spieler Name vom Killer  
 **[OpferName]**  Der Spieler Name vom Opfer  
 **[Grund...**  Der Grund, warum der Kill manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+
 Fügt einen Kill manuell hinzu. Das Kopfgeld aktuelle Kopfgeld wird ausgezahlt. Wird benutzt, wenn Kills vom Plugin nicht registriert wurden, zB. aufgrund einer Falle oder TNT.
 
 ```console
@@ -191,6 +202,7 @@ Dieser Befehl kann nur von Command Blöcken ausgeführt werden. Er teleportiert 
 /startprojectforplayers [SpielerName]
 ```
 **[SpielerName]** Name des Spielers welcher teleportiert werden soll.  
+
 Dieser Befehl kann nicht von Command Blöcken ausgeführt werden. Er wird benutzt um für den ausgewählten Spieler das Projekt manuell zu starten.
 
 ## /team
@@ -203,6 +215,7 @@ Listet alle Teams auf, mit Beacon Koordinaten und Punkten
 /team info [TeamNummer]
 ```
 **[TeamNummer]** Id des Teams.  
+
 Gibt folgende Informationen:
 
 - Teamleader
@@ -242,6 +255,7 @@ Zeigt die verbleibende Zeit vom eigenen Totem-Cooldown an.
 /totemCooldown [PlayerName]
 ```
 **[PlayerName]** Der Name von einem Spieler.
+
 Zeigt die verbleibende Zeit vom Totem-Cooldown an.
 
 ## /transaction
@@ -254,6 +268,7 @@ Listet die neusten Transaktionen auf, mit Id, Zeit, Spieler, Diamanten und Punkt
 /transaction list [Seite]
 ```
 **[Seite]** Seitenzahl um ältere Transaktionen anzuzeigen.   
+
 Listet 10 Transaktionen auf, welche sich auf der angegebenen Seite befinden.
 
 ```console
@@ -261,6 +276,7 @@ Listet 10 Transaktionen auf, welche sich auf der angegebenen Seite befinden.
 ```
 
 **[Id]** Nummer der Transaktion.  
+
 Gibt folgende Informationen:
 
 - Datum & Zeit
@@ -276,14 +292,16 @@ Gibt folgende Informationen:
 **[Anzahl]** Die Anzahl Diamanten welche transferiert werden. Kann auch negativ sein.  
 **[SpielerName]** Der Name des Empfängers  
 **[Grund...** Der Grund, warum die Transaktion manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+
 Führt eine neue Transaktion aus. Die Diamanten werden zum Guthaben vom ausgewählten Spieler dazu oder abgerechnet. Das Guthaben des Spielers kann so auch ins negative fallen.
 
 ```console
 /transaction add points [Anzahl] [SpielerName] [Grund...
 ```
-**[Anzahl]** Die Anzahl Diamanten welche transferiert werden. Kann auch negativ sein.  
+**[Anzahl]** Die Anzahl Punkte welche transferiert werden. Kann auch negativ sein.  
 **[SpielerName]** Der Name des Empfängers  
 **[Grund...** Der Grund, warum die Transaktion manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
+
 Führt eine neue Transaktion aus. Die Punkte werden dem Team vom ausgewählten Spieler dazu oder abgerechnet.
 
 ```console
@@ -291,3 +309,4 @@ Führt eine neue Transaktion aus. Die Punkte werden dem Team vom ausgewählten S
 ```
 
 Macht eine Transaktion rückgängig. Statt sie zu löschen wird automatisch eine neue Transaktion mit den umgedrehten Anzahlen ausgeführt. So kann man im Nachhinein noch nachvollziehen was warum rückgängig gemacht wurde. Darum ist es Theoretisch möglich, die selbe Transaktion mehrmals rückgängig zu machen.
+
