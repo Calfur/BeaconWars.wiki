@@ -25,7 +25,17 @@ Aktiviert oder Deaktiviert den Baumodus
 ```console
 /buildmode
 ```
-d
+Mit diesem Command wird der Baumodus aktiviert. Dazu müssen folgende Bedingungen erfüllt sein:
+
+- Kein Baumodus Cooldown
+- In der Nähe des eigenen Beacons
+- Keiner aus dem eigenen Team hat in der letzten Zeit gekämpft
+- Kein Beacon Event aktiv
+
+Die Bedingungen können durch [Konfigurationen](Konfigurationen) angepasst werden.  
+
+Wenn der Baumodus bereits aktiv ist, wird er mit dem selben Command wieder deaktiviert. Nun gibt es einen Cooldown, bis der Spieler wieder in den Baumodus wechseln kann.
+
 ## /collect
 Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 ```console
