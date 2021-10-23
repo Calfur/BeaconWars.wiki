@@ -76,6 +76,7 @@ Benennt nametags welche in der Main-Hand gehalten werden
 /namenametag [Name...
 ```
 **[Name...** Der Name welchen das Nametag erhalten soll. Mehrere Wörter sind möglich.  
+
 Weil Ambosse deaktiviert sind, gibt es keine andere Möglichkeit Nametags umzubenennen. 
 
 ## /player
