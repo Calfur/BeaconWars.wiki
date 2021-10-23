@@ -98,12 +98,12 @@ Gibt folgende Informationen:
 ```
 **[TeamNummer]**  Die Nummer des Teams vom Spieler  
 **[RealName]**  Der Name des Spielers, mit welchem der Spieler ausserhalb von Minecraft identifiziert wird  
-Fügt neue Spieler hinzu. Das Team des Spielers muss zuerst hinzugefügt werden. 
+Fügt einen Spieler hinzu. Das Team des Spielers muss zuerst hinzugefügt werden. 
 
 ```console
 /player edit [SpielerName] [TeamNummer] [RealName]
 ```
-Editiert bestehende Spieler. Der **[SpielerName]** kann mit dem Command nicht editiert werden. Falls dies nötig ist, weil der Spieler seinen Namen gewechselt hat, muss der Server gestoppt werden und der Spieler in der Datei manuell angepasst werden. 
+Editiert den bestehenden Spieler mit dem **[SpielerName]**. Der **[SpielerName]** kann mit dem Command nicht editiert werden. Falls dies nötig ist, weil der Spieler seinen Namen gewechselt hat, muss der Server gestoppt werden und der Spieler Name in der Datei manuell angepasst werden. 
 ```console
 /player delete [SpielerName]
 ```
@@ -126,8 +126,8 @@ Listet 10 Kills auf, welche sich auf der angegebenen Seite befinden.
 **[Id]** Nummer des Kills.  
 Gibt folgende Informationen:
 
-- Killer
-- Opfer
+- Killer Name
+- Opfer Name
 - Datum & Zeit
 
 ```console
@@ -136,7 +136,7 @@ Gibt folgende Informationen:
 **[KillerName]**  Der Spieler Name vom Killer  
 **[OpferName]**  Der Spieler Name vom Opfer  
 **[Grund...**  Der Grund, warum der Kill manuell hinzugefügt wird. Mehrere Wörter sind möglich.  
-Fügt Kills manuell hinzu. Wird benutzt, wenn Kills vom Plugin nicht registriert wurden, zB. aufgrund einer Falle oder TnT
+Fügt einen Kill manuell hinzu. Das Kopfgeld aktuelle Kopfgeld wird ausgezahlt. Wird benutzt, wenn Kills vom Plugin nicht registriert wurden, zB. aufgrund einer Falle oder TNT.
 
 ```console
 /playerkill delete [Id]
@@ -150,45 +150,85 @@ Aktiviert oder Deaktiviert den Projektstart Zustand
 ```console
 /projectStart
 ```
-d
+Beim ersten mal benutzen wird der Server in den Startzustand versetzt. In diesem Zustand sind folgende Einstellungen aktiv:
+
+- Difficulty Peaceful
+- Immer Tag
+- Kein Mobspawning
+- Kein Wetter
+- Kein PvP
+- Kein Stündlicher Diamantdrop
+
+Beim zweiten mal benutzen startet ein 10s Countdown im Chat. Nach den 10s wird das Projekt gestartet:
+
+- Alle Spieler werden zu ihrem Beacon Teleportiert
+- Alle Spieler werden in den Survival Modus gesetzt
+- Spawnpoint wird zum Beacon gesetzt 
+- Difficulty Normal
+- Time set 0, Tag startet
+- Wetter wird aktiviert
+- Mobs spawnen
+- PvP wird aktiviert
+- Stündlicher Diamantdrop wird aktiviert
+
+Wenn der Command während dem Countdown erneut ausgeführt wird, wird der Countdown abgebrochen und der Server bleibt im Startzustand.
+
+Wenn der Server im Startzustand neu gestartet oder mit `/reload` neu geladen wird, bleiben die veränderten gamerules bestehen, das Plugin befindet sich aber nicht mehr im Startmodus. Darum muss der Command erneut ausgeführt werden.   
+
 ## /reloadConfig
 Ladet die Konfigurationen neu basierend auf dem config.yml file
 ```console
 /reloadconfig
 ```
-d
+Die BeaconWars [Konfigurationen](Konfigurationen) werden neu geladen. Mit diesem Befehl kann das Neustarten oder Reloaden des Kompletten Servers umgangen werden, ein aktiver Beacon Event wird nicht gelöscht.
 ## /startProjectForPlayers
-Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint)
+Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint). Der Command wird benötigt für Spieler welche den Projektstart verpasst haben oder keinen Spawnpoint mehr haben. 
 ```console
 /startprojectforplayers
 ```
-d
+Dieser Befehl kann nur von Command Blöcken ausgeführt werden. Er teleportiert alle Spieler welche sich maximal 5 Blöcke um den Command Block herum befinden zu ihrer Base und setzt sie in den Startzustand.
 ```console
-/startprojectforplayers [Spieler]
+/startprojectforplayers [SpielerName]
 ```
-d
+**[SpielerName]** Name des Spielers welcher teleportiert werden soll.  
+Dieser Befehl kann nicht von Command Blöcken ausgeführt werden. Er wird benutzt um für den ausgewählten Spieler das Projekt manuell zu starten.
+
 ## /team
 Interagiert mit der Teamdatenbank
 ```console
-/<command> list
+/team list
 ```
-d
+Listet alle Teams auf, mit Beacon Koordinaten und Punkten
 ```console
-/<command> info [TeamNummer]
+/team info [TeamNummer]
 ```
-d
+**[TeamNummer]** Id des Teams.  
+Gibt folgende Informationen:
+
+- Teamleader
+- Farbe
+- Punkte
+- Beacon Koordinaten
+
 ```console
-/<command> add [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
+/team add [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
 ```
-d
+**[Farbe]** Die Teamfarbe, ein Wert aus dieser Liste: `AQUA, BLUE, DARK_AQUA, DARK_BLUE, DARK_GREEN, DARK_PURPLE, DARK_RED, GREEN, LIGHT_PURPLE, RED, WHITE, YELLOW `.  
+**[Beacon_x]** Die X-Koordinate vom Beacon.  
+**[Beacon_y]** Die Y-Koordinate vom Beacon.  
+**[Beacon_z] **Die Z-Koordinate vom Beacon.  
+**[TeamLeader]** Der Team Leader welcher zuständig ist für das Team. Auf diesen Namen werden Teampunkte abgezogen wenn der Beacon geklaut wurde. Ansonsten hat der Team Leader keine funktion im Plugin.  
+Fügt ein neues Team hinzu. 
+
 ```console
-/<command> edit [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
+/team edit [TeamNummer] [Farbe] [Beacon_x] [Beacon_y] [Beacon_z] [TeamLeader]
 ```
-d
+Editiert das bestehende Team mit der **[TeamNummer]**. Die **[TeamNummer]** kann mit dem Command nicht editiert werden. 
 ```console
-/<command> delete [TeamNumme]
+/team delete [TeamNumme]
 ```
-d
+Löscht das Team, dies kann nicht rückgängig gemacht werden.  
+
 ## /totemCooldown
 Gibt die verbleibende cooldown Zeit zurück
 ```console
