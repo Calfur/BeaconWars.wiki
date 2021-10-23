@@ -5,8 +5,8 @@ Zum hinzufügen oder löschen von Beacon Events
 /beaconevent add [StartDatumZeit]
 ```
 
-Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes startet wird im Scoreboard angezeigt.  
-**[StartDatumZeit]** Die Start Zeit des Beacon Events im Format `yyyy-MM-dd_HH:mm`  
+**[StartDatumZeit]** Die Start Zeit des Beacon Events im Format `yyyy-MM-dd_HH:mm`.  
+Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes startet wird im Scoreboard angezeigt.
 
 ```console
 /beaconevent add [StartDatumZeit] [EventDauer] [RaubzugDauer]
@@ -41,7 +41,7 @@ Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 ```console
 /collect diamond [Anzahl]
 ```
-**[Anzahl]** Wie viele Diamanten der Spieler einsammeln möchte  
+**[Anzahl]** Wie viele Diamanten der Spieler einsammeln möchte.  
 Durch das töten von gegnerischen Spielern bekommt man Diamanten gutgeschrieben. Den aktuellen Kontostand kann man sich ansehen, in dem man Tab drückt.  Der Command kann nur ausgeführt werden, wenn ein Inventarslot frei ist.
 
 ## /compass
@@ -69,7 +69,7 @@ Benennt nametags welche in der Main-Hand gehalten werden
 ```console
 /namenametag [Name...
 ```
-**[Name...** Der Name welchen das Nametag erhalten soll. Mehrere Wörter sind möglich  
+**[Name...** Der Name welchen das Nametag erhalten soll. Mehrere Wörter sind möglich.  
 Weil Ambosse deaktiviert sind, gibt es keine andere Möglichkeit Nametags umzubenennen. 
 
 ## /player
@@ -78,23 +78,36 @@ Interagiert mit der Spielerdatenbank
 ```console
 /player list
 ```
-d
+Listet alle Spieler auf, mit Kills, Toden und Kopfgeld.
 ```console
 /player info [SpielerName]
 ```
-d
+**[SpielerName]** Minecraft Name des Spielers.  
+Gibt folgende Informationen:
+
+- Team Nummer
+- Real Name
+- Diamant Guthaben
+- K/D (Tode nur durch Gegner)
+- Anzahl Tode insgesammt
+- Spielzeit
+- Kopfgeld
+
 ```console
 /player add [SpielerName] [TeamNummer] [RealName]
 ```
-d
+**[TeamNummer]**  Die Nummer des Teams vom Spieler  
+**[RealName]**  Der Name des Spielers, mit welchem der Spieler ausserhalb von Minecraft identifiziert wird  
+Fügt neue Spieler hinzu. Das Team des Spielers muss zuerst hinzugefügt werden. 
+
 ```console
 /player edit [SpielerName] [TeamNummer] [RealName]
 ```
-d
+Editiert bestehende Spieler. Der **[SpielerName]** kann mit dem Command nicht editiert werden. Falls dies nötig ist, weil der Spieler seinen Namen gewechselt hat, muss der Server gestoppt werden und der Spieler in der Datei manuell angepasst werden. 
 ```console
 /player delete [SpielerName]
 ```
-d
+Löscht den Spieler, dies kann nicht rückgängig gemacht werden.
 ## /playerkill
 Interagiert mit der Killdatenbank
 ```console
@@ -116,7 +129,9 @@ d
 ```console
 /playerkill delete [Id]
 ```
-d
+Löscht den Kill, dies kann nicht rückgängig gemacht werden.  
+Das löschen des Kills hat keinen Einfluss auf die ausgezahlte Belohnung. Um diese Rückgängig zu machen muss der Command [/transaction reverse](#transaction) benutzt werden.
+
 ## /projectStart
 Aktiviert oder Deaktiviert den Projektstart Zustand
 
