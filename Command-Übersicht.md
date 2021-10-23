@@ -1,4 +1,4 @@
-### /beaconEvent
+## /beaconEvent
 Zum hinzufügen oder löschen von Beacon Events
 
 ```console
@@ -20,19 +20,19 @@ Fügt einen neuen Beacon Event hinzu. Der Beacon Event welcher als nächstes sta
 Löscht den Beacon Event, welcher als nächstes startet.  
 
 
-### /buildmode
+## /buildmode
 Aktiviert oder Deaktiviert den Baumodus
 ```console
 /buildmode
 ```
 d
-### /collect
+## /collect
 Gibt dem Spieler die gewünschte Anzahl Diamanten aus seinem Belohnungsguthaben
 ```console
 /collect diamond [Anzahl]
 ```
 d
-### /compass
+## /compass
 Erhalte einen Kompass welcher auf das ausgewählten Ziel zeigt
 
 ```console
@@ -47,14 +47,14 @@ d
 /compass Beacon [TeamNummer]
 ```
 d
-### /nameNametag
+## /nameNametag
 Benennt nametags welche in der Main-Hand gehalten werden
 
 ```console
 /namenametag [Name...
 ```
 d
-### /player
+## /player
 Interagiert mit der Spielerdatenbank
 
 ```console
@@ -77,7 +77,7 @@ d
 /player delete [SpielerName]
 ```
 d
-### /playerkill
+## /playerkill
 Interagiert mit der Killdatenbank
 ```console
 /playerkill list
@@ -99,20 +99,20 @@ d
 /playerkill delete [Id]
 ```
 d
-### /projectStart
+## /projectStart
 Aktiviert oder Deaktiviert den Projektstart Zustand
 
 ```console
 /projectStart
 ```
 d
-### /reloadConfig
+## /reloadConfig
 Ladet die Konfigurationen neu basierend auf dem config.yml file
 ```console
 /reloadconfig
 ```
 d
-### /startProjectForPlayers
+## /startProjectForPlayers
 Teleportiert Spieler zu ihrem Teambeacon und setzt sie in den Startzustand (Effekte, Hunger, Spawnpoint)
 ```console
 /startprojectforplayers
@@ -122,7 +122,7 @@ d
 /startprojectforplayers [Spieler]
 ```
 d
-### /team
+## /team
 Interagiert mit der Teamdatenbank
 ```console
 /<command> list
@@ -144,7 +144,7 @@ d
 /<command> delete [TeamNumme]
 ```
 d
-### /totemCooldown
+## /totemCooldown
 Gibt die verbleibende cooldown Zeit zurück
 ```console
 /totemCooldown
@@ -154,7 +154,7 @@ d
 /totemCooldown [PlayerName]
 ```
 d
-### /transaction
+## /transaction
 Interagiert mit der Transaktionsdatenbank
 ```console
 /transaction list
