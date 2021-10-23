@@ -309,5 +309,5 @@ Führt eine neue Transaktion aus. Die Punkte werden dem Team vom ausgewählten S
 /transaction reverse [Id] [Grund...
 ```
 
-Macht eine Transaktion rückgängig. Statt sie zu löschen wird automatisch eine neue Transaktion mit den umgedrehten Anzahlen ausgeführt. So kann man im Nachhinein noch nachvollziehen was warum rückgängig gemacht wurde. Darum ist es Theoretisch möglich, die selbe Transaktion mehrmals rückgängig zu machen.
+Macht eine Transaktion rückgängig. Statt sie zu löschen wird automatisch eine neue Transaktion mit den umgedrehten Punkte- und Diamant- Anzahlen ausgeführt. So kann man im Nachhinein noch nachvollziehen was warum rückgängig gemacht wurde. Darum ist es Theoretisch möglich, die selbe Transaktion mehrmals rückgängig zu machen.
 
