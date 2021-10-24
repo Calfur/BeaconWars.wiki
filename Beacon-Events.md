@@ -1,6 +1,7 @@
 ## Ablauf
 
 Mit dem Command [/beaconEvent](./Command-Übersicht#beaconEvent) wird das Event hinzugefügt. Das jeweils nächste Beaconevent wird im Scoreboard angezeigt:  
+
 ![BeaconEventScoreboard](./Images/BeaconEventScoreboard.png)
 
 Sobald der gesetzte Zeitpunkt erreicht ist, wird das Beaconevent gestartet. Alle Spieler werden zu ihrem Beacon teleportiert und im Chat wird eine Info angezeigt. Nun wird das Ende des Beaconevents im Scoreboard angezeigt. Nether und Endportale sind während dem Event deaktiviert. Ausserdem werden die Spieler beim Tod nur 2min gebannt.  
