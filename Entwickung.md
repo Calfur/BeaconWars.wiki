@@ -15,5 +15,5 @@ setblock ~ ~1 ~2 minecraft:chest[facing=south]{LootTable:"minecraft:chests/end_c
 setblock ~ ~2 ~ air
 ```
 
-![Chest loot Test](./images/ChestLootTest.png)
+![Chest loot Test](./Images/ChestLootTest.png)
 
