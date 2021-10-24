@@ -1,5 +1,5 @@
 ## /beaconEvent
-Zum hinzufügen oder löschen von Beacon Events
+Zum hinzufügen oder löschen von [Beacon Events](./Beacon-Events)
 
 ```console
 /beaconevent add [StartDatumZeit]

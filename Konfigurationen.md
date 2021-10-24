@@ -1,7 +1,7 @@
 Nach Wunsch können einige Dinge selbst anders gebalanced werden, ohne den Code anzupassen. Dazu gibt es für BeaconWars ein eigenes das config.yml file, welches sich hier befindet: `\Plugins\BeaconWars\config.yml`  
 Falls Eine Konfiguration nicht angepasst wird, wird automatisch der Default Wert verwendet.  
 
-Das hier ist ein Beispiel von allen möglichen Konfigurationen, jeweils mit ihrem Default Wert. Es empfiehlt sich nicht alle, sondern nur die Konfigurationen welche man anpassen möchte hier zu kopieren und ins config.yml file einzufügen. Nach dem speichern des files können die Konfigurationen mit dem Command  [/reloadconfig](./Command-Übersicht#reloadconfig) neu geladen werden. 
+Das hier ist ein Beispiel von allen möglichen Konfigurationen, jeweils mit ihrem Default Wert. Es empfiehlt sich nicht alle, sondern nur die Konfigurationen welche man anpassen möchte hier zu kopieren und ins config.yml File einzufügen. Nach dem speichern des files können die Konfigurationen mit dem Command  [/reloadconfig](./Command-Übersicht#reloadconfig) neu geladen werden. 
 
 ```yaml
 # The title of the scoreboard
