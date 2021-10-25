@@ -4,16 +4,16 @@ Mit dem Command [/beaconEvent](./Command-Übersicht#beaconEvent) wird das Event 
 
 ![BeaconEventScoreboard](./Images/BeaconEventScoreboard.png)
 
-Zur definierten Zeit wird das Beaconevent gestartet. Alle Spieler werden zu ihrem Beacon teleportiert und im Chat wird eine Info angezeigt. Nun wird das Ende des Beaconevents im Scoreboard angezeigt. Nether und Endportale sind während dem Event deaktiviert. Ausserdem werden die Spieler beim Tod nur 2min gebannt.  
-Die Spieler können nun zu einem gegnerischen Team laufen und dort einen **Beacon klauen**. Danach müssen sie ihn innerhalb von 12min zurück zur eigenen Base bringen. Gleichzeitig muss der eigene Beacon verteidigt werden. Um die Person welche einen Beacon geklaut hat zu verfolgen, kann der Command [/compass beacon](./Command-Übersicht#compass) verwendet werden.   
-Der Spieler mit dem Beacon im Inventar hat einige Nachteile, um die **Verfolgung** leichter zu machen:
+Zur definierten Zeit wird das Beacon Event automatisch gestartet. Alle Spieler werden zu ihrem Beacon teleportiert und im Chat wird eine Info angezeigt. Nun wird das Ende des Beaconevents im Scoreboard angezeigt. Nether und Endportale sind während dem Event deaktiviert. Ausserdem werden die Spieler beim Tod nur 2min gebannt.  
+Die Spieler können nun zu einem gegnerischen Team laufen und dort einen **Beacon klauen**. Danach müssen sie ihn innerhalb von 12min zurück zur eigenen Base bringen. Gleichzeitig muss der eigene Beacon verteidigt werden. Um die Person, welche einen Beacon geklaut hat, zu verfolgen, kann der Command [/compass beacon](./Command-Übersicht#compass) verwendet werden.   
+Der Spieler mit dem Beacon im Inventar hat einige Nachteile, um die **Verfolgung** Leichter zu machen:
 
 - Enderperlen deaktiviert
 - Weakness I
 - Glowing
 - Beacon kann nicht aus dem Inventar entfernt werden (Truhen, dropen, platzieren)
 
-Leavt oder stirbt der Spieler mit dem Beacon im Inventar, wird der Beacon aus dem Inventar gelöscht und zurück in die Base platziert. Das selbe passiert, wenn die 12min oder das gesammte Event abgelaufen sind.  
+Leavt oder stirbt der Spieler mit dem Beacon im Inventar, wird der Beacon aus dem Inventar gelöscht und zurück in die Base platziert. Dasselbe passiert, wenn die 12min oder das gesamte Event abgelaufen sind.  
 
 
 ![BeaconEventOngoingRaid](./Images/BeaconEventOngoingRaid.png)
