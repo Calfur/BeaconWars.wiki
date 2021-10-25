@@ -82,4 +82,4 @@ Die Ordnerstruktur des Servers sollte jetzt ungefähr so aussehen:
 - [ ] Falls nach einigen Stunden Spielen die **Serverperformance** nachlässt, empfiehlt es sich den Server neu zu starten.  
   Wichtig: wenn der Server während eines Beacon Events neu gestartet wird, wird der Beacon Event gelöscht.
   
-- [ ] Es ist Theoretisch leicht möglich eine **Webseite** zu programmieren, welche **Statistiken** aus dem Projekt anzeigt. Man könnte zum Beispiel den aktuellen Punktestand der Teams anzeigen, oder eine Liste mit allen Kills mit Informationen wie der Uhrzeit etc. Falls man Angst vor DDos attacken hat, könnte man regelmässig eine Kopie der Datenbank (json Files) vom Meincraft Server auf einen zweiten Webserwer schicken.
+- [ ] Es ist Theoretisch leicht möglich, eine **Webseite** zu programmieren, welche **Statistiken** aus dem Projekt anzeigt. Man könnte zum Beispiel den aktuellen Punktestand der Teams anzeigen, oder eine Liste mit allen Kills mit Informationen wie der Uhrzeit etc. Falls man Angst vor DDoS Attacken hat, könnte man regelmässig eine Kopie der Datenbank (json Files) vom Minecraft Server auf einen zweiten Webserwer schicken.
