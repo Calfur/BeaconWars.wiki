@@ -15,7 +15,7 @@ Dies ist die Technische Dokumentation von BeaconWars. Das Ziel dieser Dokumentat
 
 ## Externe Links
 
-- [Beaconwars Github](https://github.com/Calfur/BeaconWars)
+- [BeaconWars GitHub](https://github.com/Calfur/BeaconWars)
 - [Plugin Download](https://github.com/Calfur/BeaconWars/releases/latest)
 - [Dokumentation für Teilnehmer](https://1drv.ms/p/s!AqmNtkCHF4Gs33VF97y5w70egxEv)  
 - [Spigot Javadocs](https://hub.spigotmc.org/javadocs/bukkit/index.html)
